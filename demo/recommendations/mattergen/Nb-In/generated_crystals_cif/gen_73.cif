@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Nb4In2
+_chemical_formula_sum              "Nb4 In2"
+_cell_length_a       3.5406304415768113
+_cell_length_b       4.668945966593126
+_cell_length_c       7.431644439697266
+_cell_angle_alpha    108.0024004031466
+_cell_angle_beta     89.90974838250706
+_cell_angle_gamma    90.00138903581292
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.12177957594394685  0.20939831435680392  0.8933857083320618  1.0000
+  Nb  Nb2       1.0  0.621389389038086  0.7095882892608643  0.8938080668449402  1.0000
+  Nb  Nb3       1.0  0.6219772696495057  0.05243803560733795  0.5781004428863525  1.0000
+  Nb  Nb4       1.0  0.12260411679744722  0.5519927144050598  0.5780652165412903  1.0000
+  In  In1       1.0  0.6218152046203614  0.3808632791042328  0.23564986884593964  1.0000
+  In  In2       1.0  0.12207965552806856  0.8810876607894897  0.23585134744644165  1.0000

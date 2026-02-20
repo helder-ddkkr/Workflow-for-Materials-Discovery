@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga7Sb
+_chemical_formula_sum              "Ga7 Sb1"
+_cell_length_a       6.132704506125039
+_cell_length_b       6.131499239260946
+_cell_length_c       6.1280198097229
+_cell_angle_alpha    60.102047049427895
+_cell_angle_beta     60.1202287006272
+_cell_angle_gamma    60.07442277709567
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.6416431665420532  0.21465732157230377  0.8767485022544861  1.0000
+  Ga  Ga2       1.0  0.14134481549263003  0.7148067951202393  0.3762662708759308  1.0000
+  Ga  Ga3       1.0  0.6408140659332275  0.7151520848274231  0.8769255876541138  1.0000
+  Ga  Ga4       1.0  0.6410242915153503  0.21477307379245758  0.37650832533836365  1.0000
+  Ga  Ga5       1.0  0.14143067598342896  0.21418252587318418  0.8766106367111206  1.0000
+  Ga  Ga6       1.0  0.6413455605506898  0.7144576907157898  0.37710344791412354  1.0000
+  Ga  Ga7       1.0  0.14142878353595734  0.2142428606748581  0.3766343295574188  1.0000
+  Sb  Sb1       1.0  0.1407004445791244  0.713548481464386  0.8760002851486206  1.0000

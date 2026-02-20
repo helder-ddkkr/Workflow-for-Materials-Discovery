@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr5EuSrEu
+_chemical_formula_sum              "Sr6 Eu2"
+_cell_length_a       6.899345483189761
+_cell_length_b       8.426147364559746
+_cell_length_c       8.418116569519043
+_cell_angle_alpha    120.09027129116654
+_cell_angle_beta     89.99099348475242
+_cell_angle_gamma    90.00417575032
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.2893872559070587  0.6271909475326538  0.6052661538124084  1.0000
+  Sr  Sr2       1.0  0.7894775867462158  0.9638381600379944  0.27678272128105164  1.0000
+  Sr  Sr3       1.0  0.2892768979072571  0.6277630329132079  0.1089345440268516  1.0000
+  Sr  Sr4       1.0  0.28914687037467957  0.13089221715927124  0.10885692387819289  1.0000
+  Sr  Sr5       1.0  0.7895666360855103  0.9630138874053955  0.7734402418136597  1.0000
+  Eu  Eu1       1.0  0.7891882061958313  0.461985319852829  0.274319052696228  1.0000
+  Sr  Sr6       1.0  0.7898495197296143  0.4602941870689392  0.7734594345092773  1.0000
+  Eu  Eu2       1.0  0.28952085971832275  0.12898211181163785  0.6080726981163024  1.0000

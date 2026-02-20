@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Y3In2
+_chemical_formula_sum              "Y3 In2"
+_cell_length_a       5.279797478188805
+_cell_length_b       5.278954922906742
+_cell_length_c       6.579646587371826
+_cell_angle_alpha    66.41072134932921
+_cell_angle_beta     66.4043949589046
+_cell_angle_gamma    60.07906300132231
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.7885858416557312  0.8949580192565918  0.7156907916069031  1.0000
+  Y   Y2        1.0  0.5744232535362244  0.6810410022735596  0.3571891188621521  1.0000
+  Y   Y3        1.0  0.36150938272476196  0.46774002909660345  0.9962881207466125  1.0000
+  In  In1       1.0  0.9869142770767211  0.09323429316282272  0.1197531670331955  1.0000
+  In  In2       1.0  0.16291888058185575  0.26938164234161377  0.592481791973114  1.0000

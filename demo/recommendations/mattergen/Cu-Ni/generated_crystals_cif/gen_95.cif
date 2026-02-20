@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cu2NiCu2NiCuNi
+_chemical_formula_sum              "Cu5 Ni3"
+_cell_length_a       2.838870415554019
+_cell_length_b       2.838854002144878
+_cell_length_c       11.187044143676758
+_cell_angle_alpha    89.9614392554908
+_cell_angle_beta     89.97086491661813
+_cell_angle_gamma    89.89796630950794
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.6179450750350952  0.39785289764404297  0.21036967635154727  1.0000
+  Cu  Cu2       1.0  0.11785958707332611  0.8975322246551513  0.5876109004020691  1.0000
+  Ni  Ni1       1.0  0.1177496388554573  0.8973969221115111  0.08641882240772247  1.0000
+  Cu  Cu3       1.0  0.6182078123092651  0.39772677421569824  0.7172571420669556  1.0000
+  Cu  Cu4       1.0  0.11787758022546768  0.8973894715309143  0.3403652608394623  1.0000
+  Ni  Ni2       1.0  0.1179688423871994  0.8973706960678101  0.8412236571311952  1.0000
+  Cu  Cu5       1.0  0.6178622841835022  0.3975556194782257  0.9641472697257997  1.0000
+  Ni  Ni3       1.0  0.6180889010429382  0.3979088962078094  0.4641013443470002  1.0000

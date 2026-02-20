@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       NbAl8
+_chemical_formula_sum              "Nb1 Al8"
+_cell_length_a       3.8503664008746483
+_cell_length_b       6.481609836688683
+_cell_length_c       6.474655628204346
+_cell_angle_alpha    84.8553126470829
+_cell_angle_beta     72.67006921493024
+_cell_angle_gamma    72.65976942047652
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.16702616214752197  0.4833297729492188  0.08942864835262299  1.0000
+  Al  Al1       1.0  0.8326449394226075  0.4835657477378845  0.7577081918716431  1.0000
+  Al  Al2       1.0  0.16708679497241974  0.15270072221755981  0.42012131214141846  1.0000
+  Al  Al3       1.0  0.16679339110851282  0.8143662810325623  0.7587913870811462  1.0000
+  Al  Al4       1.0  0.4975572228431703  0.15260954201221466  0.7589568495750427  1.0000
+  Al  Al5       1.0  0.8331474661827089  0.15110069513320923  0.08979881554841991  1.0000
+  Al  Al6       1.0  0.5014373064041138  0.8143921494483949  0.08941154181957245  1.0000
+  Al  Al7       1.0  0.501471221446991  0.4832401275634766  0.42095842957496643  1.0000
+  Al  Al8       1.0  0.8369142413139344  0.8136520981788635  0.41973087191581726  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Zn2CdZnCd
+_chemical_formula_sum              "Zn3 Cd2"
+_cell_length_a       3.031658915740751
+_cell_length_b       3.0341370574241457
+_cell_length_c       11.973100662231445
+_cell_angle_alpha    82.73270210810821
+_cell_angle_beta     82.75802147532194
+_cell_angle_gamma    59.92936468423776
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.4802598357200622  0.9368675351142882  0.8631455302238464  1.0000
+  Zn  Zn2       1.0  0.28472474217414856  0.7405148148536682  0.45133742690086365  1.0000
+  Cd  Cd1       1.0  0.8829102516174315  0.338621437549591  0.6564595103263855  1.0000
+  Zn  Zn3       1.0  0.08844026178121574  0.5444273352622985  0.039395321160554886  1.0000
+  Cd  Cd2       1.0  0.6867197751998901  0.14242441952228546  0.24570232629776  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd5NiCd2
+_chemical_formula_sum              "Cd7 Ni1"
+_cell_length_a       4.3364859208333
+_cell_length_b       4.341134450691308
+_cell_length_c       9.23057746887207
+_cell_angle_alpha    102.5273960476908
+_cell_angle_beta     102.64979952219025
+_cell_angle_gamma    89.75508551003836
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.7278473377227783  0.2916262447834015  0.9311285018920898  1.0000
+  Cd  Cd2       1.0  0.8630167245864868  0.9266993403434753  0.19829092919826508  1.0000
+  Cd  Cd3       1.0  0.4766242504119873  0.041380755603313446  0.4286629557609558  1.0000
+  Cd  Cd4       1.0  0.22625450789928436  0.7907974720001221  0.926231324672699  1.0000
+  Cd  Cd5       1.0  0.36165374517440796  0.42761969566345215  0.19984671473503113  1.0000
+  Ni  Ni1       1.0  0.9770591259002686  0.5414007902145386  0.42875900864601135  1.0000
+  Cd  Cd6       1.0  0.0908338874578476  0.1567649245262146  0.6585308313369751  1.0000
+  Cd  Cd7       1.0  0.5914919376373291  0.654836118221283  0.6577572822570801  1.0000

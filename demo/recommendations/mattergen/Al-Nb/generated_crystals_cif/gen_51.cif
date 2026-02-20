@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AlNb3
+_chemical_formula_sum              "Al1 Nb3"
+_cell_length_a       3.511180420495426
+_cell_length_b       4.508455516049955
+_cell_length_c       5.343690872192383
+_cell_angle_alpha    114.78075317125916
+_cell_angle_beta     109.20110275711595
+_cell_angle_gamma    90.04455640153536
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.12511813640594482  0.5681795477867126  0.38361409306526184  1.0000
+  Nb  Nb1       1.0  0.36575666069984436  0.3099085092544555  0.8658355474472046  1.0000
+  Nb  Nb2       1.0  0.8836928606033325  0.8267502188682555  0.901572585105896  1.0000
+  Nb  Nb3       1.0  0.6252228617668152  0.06803197413682938  0.3836968243122101  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       EuCo3
+_chemical_formula_sum              "Eu1 Co3"
+_cell_length_a       4.029658363416364
+_cell_length_b       4.029742324748884
+_cell_length_c       5.566947937011719
+_cell_angle_alpha    68.79393907143287
+_cell_angle_beta     68.79808468118415
+_cell_angle_gamma    59.98462797007251
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Eu  Eu1       1.0  0.0478486530482769  0.03890148922801018  0.9113373756408691  1.0000
+  Co  Co1       1.0  0.2358471304178238  0.2265860289335251  0.3478679060935974  1.0000
+  Co  Co2       1.0  0.5486902594566345  0.5390615463256836  0.410167396068573  1.0000
+  Co  Co3       1.0  0.8601989150047302  0.850986897945404  0.4753318727016449  1.0000

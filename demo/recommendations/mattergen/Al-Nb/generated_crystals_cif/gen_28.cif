@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Nb2Al2
+_chemical_formula_sum              "Nb2 Al2"
+_cell_length_a       3.955172541429657
+_cell_length_b       3.9547968235885977
+_cell_length_c       4.305418968200684
+_cell_angle_alpha    89.99265322110712
+_cell_angle_beta     90.00210620277102
+_cell_angle_gamma    90.01819812864757
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.8929674029350281  0.9350008368492125  0.22175894677639008  1.0000
+  Nb  Nb2       1.0  0.3932715058326721  0.43509283661842346  0.22216656804084778  1.0000
+  Al  Al1       1.0  0.8931513428688049  0.43493407964706415  0.7214670181274414  1.0000
+  Al  Al2       1.0  0.3932710289955139  0.9352766275405883  0.7213913202285767  1.0000

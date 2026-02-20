@@ -1,0 +1,15 @@
+Requeriments:
+
+conda env with python==3.10 (recommended) 
+
+pip install orb-models (Installs several necessary modules)
+
+pip install pandas
+
+pip install pymatgen
+
+pip install gensim
+
+pip install phonopy
+
+pip install seekpath

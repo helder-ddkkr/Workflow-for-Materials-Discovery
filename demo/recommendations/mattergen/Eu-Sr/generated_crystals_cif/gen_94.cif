@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Sr3Eu4
+_chemical_formula_sum              "Sr3 Eu4"
+_cell_length_a       7.504509613953625
+_cell_length_b       7.342969980050198
+_cell_length_c       7.339590549468994
+_cell_angle_alpha    119.96081258786538
+_cell_angle_beta     89.93430290869505
+_cell_angle_gamma    90.07872043246158
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.963145911693573  0.9019491076469421  0.6870488524436951  1.0000
+  Sr  Sr2       1.0  0.20594903826713562  0.5682066679000854  0.019740361720323563  1.0000
+  Sr  Sr3       1.0  0.20628903806209564  0.23527547717094424  0.3533991277217865  1.0000
+  Eu  Eu1       1.0  0.7022934556007385  0.40122038125991827  0.6862291693687439  1.0000
+  Eu  Eu2       1.0  0.7025495767593384  0.40155085921287537  0.18635433912277224  1.0000
+  Eu  Eu3       1.0  0.456089586019516  0.9013286232948304  0.6860530972480774  1.0000
+  Eu  Eu4       1.0  0.7017116546630859  0.901656448841095  0.1867829114198685  1.0000

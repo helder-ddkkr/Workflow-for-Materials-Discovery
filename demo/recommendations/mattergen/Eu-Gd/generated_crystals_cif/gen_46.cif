@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Eu3GdEu
+_chemical_formula_sum              "Eu4 Gd1"
+_cell_length_a       5.483551274307329
+_cell_length_b       6.643756632729467
+_cell_length_c       6.635361671447754
+_cell_angle_alpha    80.11236777006339
+_cell_angle_beta     65.52630691904358
+_cell_angle_gamma    65.54890236570738
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Eu  Eu1       1.0  0.5106424689292907  0.6195235848426819  0.2754477262496949  1.0000
+  Eu  Eu2       1.0  0.7054144740104675  0.0250730998814106  0.4798944294452669  1.0000
+  Eu  Eu3       1.0  0.3062434494495392  0.22945752739906314  0.07457464188337326  1.0000
+  Gd  Gd1       1.0  0.9083258509635925  0.4242567718029022  0.6752403974533081  1.0000
+  Eu  Eu4       1.0  0.11110332608222966  0.8247267007827759  0.8701597452163697  1.0000

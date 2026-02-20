@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Sb5Ga
+_chemical_formula_sum              "Ga3 Sb5"
+_cell_length_a       6.400956654045604
+_cell_length_b       6.394900241952414
+_cell_length_c       7.82462215423584
+_cell_angle_alpha    114.08812407077383
+_cell_angle_beta     114.06866718309865
+_cell_angle_gamma    90.05781996273554
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.5342361927032471  0.026912476867437366  0.8408636450767516  1.0000
+  Ga  Ga2       1.0  0.033881571143865585  0.5266264081001282  0.8407095074653624  1.0000
+  Sb  Sb1       1.0  0.784026563167572  0.7762373089790344  0.34044510126113875  1.0000
+  Sb  Sb2       1.0  0.3852214813232422  0.3775399923324585  0.07643665373325345  1.0000
+  Sb  Sb3       1.0  0.18296673893928528  0.6420633792877198  0.6047846078872681  1.0000
+  Sb  Sb4       1.0  0.9183720350265503  0.9107244610786438  0.07578610628843307  1.0000
+  Sb  Sb5       1.0  0.6493861079216003  0.17546381056308746  0.6043916940689087  1.0000
+  Ga  Ga3       1.0  0.28391867876052856  0.2764066159725189  0.3403940498828888  1.0000

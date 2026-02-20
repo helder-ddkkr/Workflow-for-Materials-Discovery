@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cd2Ni2
+_chemical_formula_sum              "Cd2 Ni2"
+_cell_length_a       3.1558747491660033
+_cell_length_b       3.158861660898171
+_cell_length_c       6.093731880187988
+_cell_angle_alpha    90.00703076919474
+_cell_angle_beta     89.99354797604927
+_cell_angle_gamma    89.99485937231448
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.7594175934791565  0.7465209364891052  0.5457170009613037  1.0000
+  Cd  Cd2       1.0  0.7585630416870117  0.7457847595214844  0.0463646464049816  1.0000
+  Ni  Ni1       1.0  0.25859516859054565  0.2453993260860443  0.7957779765129088  1.0000
+  Ni  Ni2       1.0  0.25869378447532654  0.2457635849714279  0.2958236634731293  1.0000

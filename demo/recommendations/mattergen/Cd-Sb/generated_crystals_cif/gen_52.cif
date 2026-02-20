@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cd2SbCd
+_chemical_formula_sum              "Cd3 Sb1"
+_cell_length_a       3.2611048874315087
+_cell_length_b       4.871740346154241
+_cell_length_c       6.470472812652588
+_cell_angle_alpha    89.94923370757515
+_cell_angle_beta     90.05031367569791
+_cell_angle_gamma    89.97182114179617
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.3047765791416168  0.10559707880020143  0.9404649138450624  1.0000
+  Cd  Cd2       1.0  0.8051840662956237  0.10600189119577408  0.39648807048797613  1.0000
+  Sb  Sb1       1.0  0.30505630373954773  0.6053218841552735  0.6194453835487366  1.0000
+  Cd  Cd3       1.0  0.8059997558593749  0.6054747700691223  0.09743472933769227  1.0000

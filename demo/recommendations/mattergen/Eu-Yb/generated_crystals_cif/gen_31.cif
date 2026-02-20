@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Yb9
+_chemical_formula_sum              "Yb9"
+_cell_length_a       5.420387572270337
+_cell_length_b       8.640187065657454
+_cell_length_c       8.612135887145996
+_cell_angle_alpha    84.29797637673954
+_cell_angle_beta     71.6566596999249
+_cell_angle_gamma    71.66286334913596
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Yb  Yb1       1.0  0.9754569530487059  0.6750386953353882  0.6464270353317261  1.0000
+  Yb  Yb2       1.0  0.31023761630058283  0.675888180732727  0.9789712429046631  1.0000
+  Yb  Yb3       1.0  0.9753699898719786  0.34179869294166565  0.9787378311157227  1.0000
+  Yb  Yb4       1.0  0.6411468386650085  0.675473690032959  0.31240037083625793  1.0000
+  Yb  Yb5       1.0  0.6418282389640808  0.34141948819160456  0.6454135775566101  1.0000
+  Yb  Yb6       1.0  0.30948835611343384  0.008318496868014334  0.6459847092628479  1.0000
+  Yb  Yb7       1.0  0.31023493409156794  0.34198570251464844  0.3143223822116852  1.0000
+  Yb  Yb8       1.0  0.9756157994270324  0.008961405605077742  0.3133479058742523  1.0000
+  Yb  Yb9       1.0  0.6427964568138123  0.007916898466646671  0.978865385055542  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Yb4
+_chemical_formula_sum              "Yb4"
+_cell_length_a       6.121097127001622
+_cell_length_b       6.120613184297538
+_cell_length_c       6.123459815979004
+_cell_angle_alpha    59.96848740871518
+_cell_angle_beta     59.98043422063284
+_cell_angle_gamma    59.958195484954004
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Yb  Yb1       1.0  0.5587188005447389  0.39256912469863886  0.9643948078155518  1.0000
+  Yb  Yb2       1.0  0.8088051676750183  0.6429994702339172  0.21376024186611176  1.0000
+  Yb  Yb3       1.0  0.3086923956871033  0.14178079366683957  0.7158273458480835  1.0000
+  Yb  Yb4       1.0  0.058853957802057245  0.8923512697219849  0.46500104665756226  1.0000

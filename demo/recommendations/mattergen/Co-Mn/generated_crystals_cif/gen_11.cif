@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Mn3Co
+_chemical_formula_sum              "Mn3 Co1"
+_cell_length_a       2.4716241234313556
+_cell_length_b       3.9409845035111344
+_cell_length_c       4.312137603759766
+_cell_angle_alpha    90.00515929740622
+_cell_angle_beta     89.91301321231865
+_cell_angle_gamma    89.99138280549597
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.907448947429657  0.8055405020713806  0.24966946244239807  1.0000
+  Mn  Mn2       1.0  0.9067060351371765  0.30547040700912476  0.577987015247345  1.0000
+  Mn  Mn3       1.0  0.40711647272109985  0.805512547492981  0.7495537400245667  1.0000
+  Co  Co1       1.0  0.40694570541381836  0.3054317533969879  0.08077666908502579  1.0000

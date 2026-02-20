@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Al2Fe2
+_chemical_formula_sum              "Al2 Fe2"
+_cell_length_a       3.1553000669759466
+_cell_length_b       3.960151386266296
+_cell_length_c       4.767894744873047
+_cell_angle_alpha    114.43083001559259
+_cell_angle_beta     109.27553377007483
+_cell_angle_gamma    89.98049468505839
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5174413919448853  0.5527713298797607  0.27483674883842474  1.0000
+  Al  Al2       1.0  0.7479966282844543  0.2837721109390259  0.7373062372207642  1.0000
+  Fe  Fe1       1.0  0.2668246030807495  0.80191969871521  0.7750037312507629  1.0000
+  Fe  Fe2       1.0  0.9976578950881958  0.03428962081670761  0.2373061627149582  1.0000

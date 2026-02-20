@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Cd4SbCd4
+_chemical_formula_sum              "Cd8 Sb1"
+_cell_length_a       4.540920290165616
+_cell_length_b       7.226705494043997
+_cell_length_c       7.227104187011719
+_cell_angle_alpha    84.26241817139385
+_cell_angle_beta     71.61374172247831
+_cell_angle_gamma    71.61329760013565
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.14808633923530584  0.7409259676933289  0.5856692790985107  1.0000
+  Cd  Cd2       1.0  0.8131456971168518  0.7470742464065553  0.2488814294338226  1.0000
+  Cd  Cd3       1.0  0.8049502372741698  0.42708837985992437  0.5855785012245178  1.0000
+  Cd  Cd4       1.0  0.4766068756580353  0.7473874688148499  0.9224003553390502  1.0000
+  Sb  Sb1       1.0  0.4764229655265808  0.0838884711265564  0.5856502652168274  1.0000
+  Cd  Cd5       1.0  0.805266261100769  0.08364810049533844  0.9287254214286803  1.0000
+  Cd  Cd6       1.0  0.4766956567764282  0.4203885495662689  0.24880310893058774  1.0000
+  Cd  Cd7       1.0  0.14030908048152926  0.42081430554389954  0.9220186471939086  1.0000
+  Cd  Cd8       1.0  0.1485396772623062  0.08355776965618135  0.24220699071884152  1.0000

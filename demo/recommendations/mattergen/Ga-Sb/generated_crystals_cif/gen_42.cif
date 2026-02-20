@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Sb6GaSb2
+_chemical_formula_sum              "Sb8 Ga1"
+_cell_length_a       6.5064309851339575
+_cell_length_b       6.542266674208796
+_cell_length_c       7.83732271194458
+_cell_angle_alpha    71.29049508996331
+_cell_angle_beta     71.3079733872789
+_cell_angle_gamma    77.16012804260305
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.3580809235572815  0.24988722801208493  0.9155077338218689  1.0000
+  Sb  Sb2       1.0  0.06433687359094621  0.9567130804061889  0.47416922450065613  1.0000
+  Sb  Sb3       1.0  0.8633203506469727  0.7445241212844849  0.9148415327072144  1.0000
+  Sb  Sb4       1.0  0.40323954820632935  0.7921502590179443  0.9269877672195435  1.0000
+  Sb  Sb5       1.0  0.5688967704772949  0.4509666860103607  0.47489944100379944  1.0000
+  Sb  Sb6       1.0  0.728234052658081  0.1151348128914833  0.07135339081287387  1.0000
+  Ga  Ga1       1.0  0.9631433486938477  0.3508450388908386  0.1947709023952484  1.0000
+  Sb  Sb7       1.0  0.5236931443214417  0.9092588424682616  0.4642015993595124  1.0000
+  Sb  Sb8       1.0  0.19776347279548645  0.5867205858230591  0.3194786310195923  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Fe3Al
+_chemical_formula_sum              "Fe3 Al1"
+_cell_length_a       3.065055848966431
+_cell_length_b       3.937270671301043
+_cell_length_c       3.936858892440796
+_cell_angle_alpha    90.02115560067962
+_cell_angle_beta     90.00196276864668
+_cell_angle_gamma    89.99332257946149
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.687898576259613  0.4762418568134308  0.3986179828643799  1.0000
+  Fe  Fe2       1.0  0.1880444884300232  0.4764440953731537  0.8987135887145996  1.0000
+  Fe  Fe3       1.0  0.6879357099533081  0.9763594269752502  0.8988096117973328  1.0000
+  Al  Al1       1.0  0.1878517121076584  0.9763659238815307  0.39870160818099976  1.0000

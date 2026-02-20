@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       CdZnCdZnCd4
+_chemical_formula_sum              "Cd6 Zn2"
+_cell_length_a       4.3135489230689545
+_cell_length_b       4.309131955312462
+_cell_length_c       9.60191535949707
+_cell_angle_alpha    103.0184317512125
+_cell_angle_beta     103.0243060227444
+_cell_angle_gamma    89.98433397001655
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.32990923523902893  0.03910894691944122  0.7100739479064941  1.0000
+  Zn  Zn1       1.0  0.20559020340442657  0.41457322239875793  0.4614721834659577  1.0000
+  Cd  Cd2       1.0  0.579648494720459  0.28891196846961975  0.20973889529705048  1.0000
+  Zn  Zn2       1.0  0.4544728100299835  0.6636608839035034  0.9587009549140931  1.0000
+  Cd  Cd3       1.0  0.7042729258537292  0.913389265537262  0.45888504385948187  1.0000
+  Cd  Cd4       1.0  0.955715537071228  0.16471286118030548  0.9611577391624452  1.0000
+  Cd  Cd5       1.0  0.8299490809440613  0.5388497710227966  0.7098345756530762  1.0000
+  Cd  Cd6       1.0  0.07998883724212646  0.7892502546310425  0.2098943442106247  1.0000

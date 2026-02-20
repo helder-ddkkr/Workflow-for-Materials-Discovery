@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Nb3InNb2
+_chemical_formula_sum              "Nb5 In1"
+_cell_length_a       3.4606066332797374
+_cell_length_b       4.694653224896929
+_cell_length_c       7.289516925811768
+_cell_angle_alpha    108.84289441504022
+_cell_angle_beta     90.01051416575307
+_cell_angle_gamma    90.00537786353719
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.5385482311248779  0.28658649325370783  0.839219629764557  1.0000
+  Nb  Nb2       1.0  0.03834892809391022  0.45003652572631836  0.16538371145725253  1.0000
+  Nb  Nb3       1.0  0.03806218504905701  0.12441886961460114  0.5136806964874268  1.0000
+  In  In1       1.0  0.03809160739183426  0.7866439819335936  0.8396406769752502  1.0000
+  Nb  Nb4       1.0  0.5382747650146484  0.9649383425712584  0.19493353366851807  1.0000
+  Nb  Nb5       1.0  0.5382076501846313  0.6099244356155396  0.48466807603836065  1.0000

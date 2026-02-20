@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       GaGe2Ga5
+_chemical_formula_sum              "Ga6 Ge2"
+_cell_length_a       5.705448056806454
+_cell_length_b       5.71150144721022
+_cell_length_c       6.148618698120117
+_cell_angle_alpha    116.10447432954379
+_cell_angle_beta     116.13597419691018
+_cell_angle_gamma    92.88233465298121
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.20924575626850123  0.7331462502479552  0.5672608017921448  1.0000
+  Ge  Ge1       1.0  0.2660781443119049  0.7897264957427979  0.11887680739164352  1.0000
+  Ge  Ge2       1.0  0.7160643935203551  0.24156560003757474  0.01928195171058178  1.0000
+  Ga  Ga2       1.0  0.7213446497917175  0.7856068015098572  0.5694180727005005  1.0000
+  Ga  Ga3       1.0  0.7728449106216431  0.2975751459598541  0.5699073672294617  1.0000
+  Ga  Ga4       1.0  0.24175621569156647  0.2634323239326477  0.06816601753234863  1.0000
+  Ga  Ga5       1.0  0.7399842143058776  0.7671892642974852  0.0697681158781051  1.0000
+  Ga  Ga6       1.0  0.2605362832546234  0.24516671895980832  0.568403959274292  1.0000

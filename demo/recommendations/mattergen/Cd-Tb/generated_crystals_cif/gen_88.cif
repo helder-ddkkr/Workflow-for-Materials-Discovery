@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Tb2CdTb
+_chemical_formula_sum              "Tb3 Cd1"
+_cell_length_a       4.861975385330161
+_cell_length_b       4.862115966182637
+_cell_length_c       4.8654327392578125
+_cell_angle_alpha    90.05214416984334
+_cell_angle_beta     90.01611492218134
+_cell_angle_gamma    90.02755548787441
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tb  Tb1       1.0  0.8193041682243347  0.038489457219839096  0.4458383321762085  1.0000
+  Tb  Tb2       1.0  0.319343626499176  0.038308028131723404  0.9457864165306091  1.0000
+  Cd  Cd1       1.0  0.31937775015830994  0.5388022065162659  0.44563984870910645  1.0000
+  Tb  Tb3       1.0  0.8192749619483948  0.5383533835411072  0.945774495601654  1.0000

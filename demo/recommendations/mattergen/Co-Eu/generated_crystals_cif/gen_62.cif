@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Eu2CoEu4Co
+_chemical_formula_sum              "Eu6 Co2"
+_cell_length_a       3.9301150915119973
+_cell_length_b       6.613679292637123
+_cell_length_c       9.58851146697998
+_cell_angle_alpha    90.15347003341662
+_cell_angle_beta     90.09242862248158
+_cell_angle_gamma    107.55983690992878
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Eu  Eu1       1.0  0.3655834496021271  0.25533562898635864  0.524523138999939  1.0000
+  Eu  Eu2       1.0  0.0716165080666542  0.6700489521026611  0.024676354601979252  1.0000
+  Co  Co1       1.0  0.9742392897605896  0.47248432040214544  0.3442528247833252  1.0000
+  Eu  Eu3       1.0  0.3648059070110321  0.25468114018440247  0.16446182131767273  1.0000
+  Eu  Eu4       1.0  0.8030015826225281  0.13044896721839905  0.8445051312446594  1.0000
+  Eu  Eu5       1.0  0.07189234346151355  0.6695511937141418  0.6648893356323242  1.0000
+  Eu  Eu6       1.0  0.634466826915741  0.7946361899375916  0.34475693106651306  1.0000
+  Co  Co2       1.0  0.46272024512290955  0.4524649381637573  0.8452507257461548  1.0000

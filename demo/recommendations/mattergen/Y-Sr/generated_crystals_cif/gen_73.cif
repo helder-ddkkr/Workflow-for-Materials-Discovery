@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr2YSr2YSr2
+_chemical_formula_sum              "Sr6 Y2"
+_cell_length_a       4.055663487419078
+_cell_length_b       4.057386398375464
+_cell_length_c       23.0031795501709
+_cell_angle_alpha    89.9996883157727
+_cell_angle_beta     90.0372133750546
+_cell_angle_gamma    89.96714246532237
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.713146984577179  0.823245644569397  0.5004153847694397  1.0000
+  Sr  Sr2       1.0  0.2128939926624298  0.3234977722167969  0.8701496720314027  1.0000
+  Y   Y1        1.0  0.21208374202251434  0.32346421480178833  0.6135252118110657  1.0000
+  Sr  Sr3       1.0  0.7127911448478699  0.8227473497390747  0.2286324501037598  1.0000
+  Sr  Sr4       1.0  0.7124274373054504  0.8235604166984558  0.7277567386627197  1.0000
+  Y   Y2        1.0  0.7131111025810242  0.8229361772537231  0.981739640235901  1.0000
+  Sr  Sr5       1.0  0.21204273402690887  0.3234163820743561  0.09318742901086807  1.0000
+  Sr  Sr6       1.0  0.21327711641788483  0.3226044178009033  0.36373084783554077  1.0000

@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       InNbIn7
+_chemical_formula_sum              "In8 Nb1"
+_cell_length_a       4.293568102924969
+_cell_length_b       7.539923375897706
+_cell_length_c       7.531585693359375
+_cell_angle_alpha    85.30564081965532
+_cell_angle_beta     73.44430637496589
+_cell_angle_gamma    73.42033313970018
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.056239496916532516  0.11122170090675354  0.025467872619628906  1.0000
+  Nb  Nb1       1.0  0.056423466652631774  0.43729710578918457  0.6993857026100159  1.0000
+  In  In2       1.0  0.3972584009170533  0.437041312456131  0.016975736245512962  1.0000
+  In  In3       1.0  0.05663082748651502  0.7622724771499634  0.3737752139568329  1.0000
+  In  In4       1.0  0.397539734840393  0.7547701597213745  0.6996826529502869  1.0000
+  In  In5       1.0  0.7296794056892395  0.7623605728149413  0.025324463844299348  1.0000
+  In  In6       1.0  0.7155758142471313  0.43702560663223267  0.3812190592288971  1.0000
+  In  In7       1.0  0.38269123435020447  0.11123037338256836  0.3746561110019684  1.0000
+  In  In8       1.0  0.7154403328895569  0.11960378289222717  0.6996330618858337  1.0000

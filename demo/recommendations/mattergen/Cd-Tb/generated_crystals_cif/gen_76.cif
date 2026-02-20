@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Tb4
+_chemical_formula_sum              "Tb4"
+_cell_length_a       3.626623213093882
+_cell_length_b       6.2891532834408315
+_cell_length_c       6.749383449554443
+_cell_angle_alpha    117.80308331815368
+_cell_angle_beta     105.5987134218639
+_cell_angle_gamma    90.011743907132
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tb  Tb1       1.0  0.6760172247886658  0.08184792846441269  0.14905111491680145  1.0000
+  Tb  Tb2       1.0  0.9258896708488464  0.6644501686096191  0.649063229560852  1.0000
+  Tb  Tb3       1.0  0.17604532837867737  0.5818474888801575  0.14897564053535456  1.0000
+  Tb  Tb4       1.0  0.4259237051010132  0.16445110738277435  0.6489905714988708  1.0000

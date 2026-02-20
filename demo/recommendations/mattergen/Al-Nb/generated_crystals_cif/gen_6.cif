@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       AlNb2Al3Nb2
+_chemical_formula_sum              "Al4 Nb4"
+_cell_length_a       3.9296033866447457
+_cell_length_b       5.854980744315142
+_cell_length_c       5.854060649871826
+_cell_angle_alpha    92.41045149913813
+_cell_angle_beta     90.12173696879539
+_cell_angle_gamma    90.14097077778729
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.1835823357105255  0.08726206421852112  0.12927523255348206  1.0000
+  Nb  Nb1       1.0  0.1834411770105362  0.07884005457162857  0.630049467086792  1.0000
+  Nb  Nb2       1.0  0.6843905448913574  0.33686429262161255  0.877470076084137  1.0000
+  Al  Al2       1.0  0.6841046214103699  0.3311622142791748  0.3781112730503082  1.0000
+  Al  Al3       1.0  0.6841833591461182  0.8366047739982605  0.8795813322067261  1.0000
+  Al  Al4       1.0  0.18349656462669373  0.5795724391937256  0.6277804970741272  1.0000
+  Nb  Nb3       1.0  0.1834060251712799  0.5879871845245361  0.1281343549489975  1.0000
+  Nb  Nb4       1.0  0.6841288208961487  0.8301396369934083  0.37963807582855225  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Nd5Sm
+_chemical_formula_sum              "Nd5 Sm1"
+_cell_length_a       5.182812492558023
+_cell_length_b       5.228835338908362
+_cell_length_c       8.220268249511719
+_cell_angle_alpha    108.53201999919135
+_cell_angle_beta     89.95346842507297
+_cell_angle_gamma    89.99818567431868
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nd  Nd1       1.0  0.8334220647811891  0.748815655708313  0.6423205137252808  1.0000
+  Nd  Nd2       1.0  0.33338481187820435  0.24859173595905307  0.6425812840461731  1.0000
+  Nd  Nd3       1.0  0.8333992958068849  0.4151103794574738  0.9754987359046936  1.0000
+  Nd  Nd4       1.0  0.33329877257347107  0.5812156796455383  0.30839017033576965  1.0000
+  Nd  Nd5       1.0  0.8334565162658693  0.08125748485326767  0.3085769712924957  1.0000
+  Sm  Sm1       1.0  0.3334680199623108  0.9151262044906616  0.975557804107666  1.0000

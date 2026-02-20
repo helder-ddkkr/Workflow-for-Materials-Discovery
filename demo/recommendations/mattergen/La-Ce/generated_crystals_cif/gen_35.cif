@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       La3Ce
+_chemical_formula_sum              "La3 Ce1"
+_cell_length_a       3.6492327989744164
+_cell_length_b       6.410973265911503
+_cell_length_c       6.9666337966918945
+_cell_angle_alpha    117.46417207554602
+_cell_angle_beta     105.25221706339215
+_cell_angle_gamma    90.015295543186
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  La  La1       1.0  0.3178251385688782  0.8862347602844237  0.9959853887557983  1.0000
+  La  La2       1.0  0.5632651448249817  0.8051407933235168  0.48862883448600763  1.0000
+  La  La3       1.0  0.07126519829034805  0.3131451904773712  0.5037494897842407  1.0000
+  Ce  Ce1       1.0  0.8172951340675354  0.38637590408325195  0.9958037734031677  1.0000

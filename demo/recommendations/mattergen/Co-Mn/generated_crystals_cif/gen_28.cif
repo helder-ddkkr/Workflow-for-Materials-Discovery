@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Co7
+_chemical_formula_sum              "Co7"
+_cell_length_a       3.964171362061599
+_cell_length_b       3.963568823580157
+_cell_length_c       6.103808879852295
+_cell_angle_alpha    71.11248116367884
+_cell_angle_beta     71.15366636692703
+_cell_angle_gamma    59.97098094347466
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.3706962466239929  0.742107331752777  0.5341498851776123  1.0000
+  Co  Co2       1.0  0.8003053665161133  0.17200042307376862  0.25037631392478943  1.0000
+  Co  Co3       1.0  0.22735661268234253  0.6024764180183411  0.963918924331665  1.0000
+  Co  Co4       1.0  0.5148397088050843  0.8882184028625487  0.10563065111637115  1.0000
+  Co  Co5       1.0  0.9418348073959351  0.3149188756942749  0.8215814232826233  1.0000
+  Co  Co6       1.0  0.08492871373891832  0.4567823112010955  0.3923816978931427  1.0000
+  Co  Co7       1.0  0.6571494340896606  0.029723744839429852  0.6772593855857849  1.0000

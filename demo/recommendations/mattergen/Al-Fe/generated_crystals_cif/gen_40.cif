@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       FeAlFe7
+_chemical_formula_sum              "Fe8 Al1"
+_cell_length_a       2.896275451855864
+_cell_length_b       6.2059564091065536
+_cell_length_c       6.206235885620117
+_cell_angle_alpha    86.89756669793148
+_cell_angle_beta     76.5587295047639
+_cell_angle_gamma    76.54942750881555
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5653132200241088  0.6120837330818176  0.7092903852462769  1.0000
+  Al  Al1       1.0  0.5647979378700256  0.27923622727394104  0.042823851108551025  1.0000
+  Fe  Fe2       1.0  0.23517191410064694  0.2789532542228699  0.7021679282188416  1.0000
+  Fe  Fe3       1.0  0.2322407960891723  0.6119659543037415  0.3749805986881256  1.0000
+  Fe  Fe4       1.0  0.8946593403816222  0.27950021624565125  0.383201539516449  1.0000
+  Fe  Fe5       1.0  0.898292303085327  0.9464635252952576  0.7095097303390503  1.0000
+  Fe  Fe6       1.0  0.5655246376991272  0.9460533261299133  0.3753383159637451  1.0000
+  Fe  Fe7       1.0  0.8946119546890258  0.6196097135543823  0.04240576922893524  1.0000
+  Fe  Fe8       1.0  0.23565538227558133  0.9389991164207458  0.04193564504384995  1.0000

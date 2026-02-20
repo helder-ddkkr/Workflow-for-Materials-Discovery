@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       GeGa8
+_chemical_formula_sum              "Ge1 Ga8"
+_cell_length_a       5.020744031217542
+_cell_length_b       6.473906663416575
+_cell_length_c       6.431678771972656
+_cell_angle_alpha    81.13755211343477
+_cell_angle_beta     67.04679608220427
+_cell_angle_gamma    67.24249562346667
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.05395830422639848  0.3139716386795044  0.3807286024093628  1.0000
+  Ga  Ga1       1.0  0.05484804883599283  0.6461405754089355  0.04858937114477156  1.0000
+  Ga  Ga2       1.0  0.387353241443634  0.3139859735965729  0.7132349014282227  1.0000
+  Ga  Ga3       1.0  0.05318791046738629  0.9814903736114502  0.7140029668807983  1.0000
+  Ga  Ga4       1.0  0.7214041352272033  0.6457006931304932  0.7137071490287781  1.0000
+  Ga  Ga5       1.0  0.38656067848205566  0.9814158678054811  0.0482968874275684  1.0000
+  Ga  Ga6       1.0  0.38747268915176386  0.6458860635757447  0.38127636909484863  1.0000
+  Ga  Ga7       1.0  0.720723569393158  0.9815571904182435  0.3809032440185547  1.0000
+  Ga  Ga8       1.0  0.7203150391578675  0.31405699253082275  0.04873907193541523  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sb3Ga
+_chemical_formula_sum              "Sb3 Ga1"
+_cell_length_a       4.592986200399991
+_cell_length_b       4.617070425192237
+_cell_length_c       6.768189907073975
+_cell_angle_alpha    89.65407390759333
+_cell_angle_beta     89.68540400582948
+_cell_angle_gamma    90.02936548702672
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.08386341482400894  0.7862284183502197  0.7924937009811402  1.0000
+  Sb  Sb2       1.0  0.08440573513507843  0.2865360975265503  0.07419589906930923  1.0000
+  Sb  Sb3       1.0  0.5831854343414307  0.7844060659408569  0.5067919492721558  1.0000
+  Ga  Ga1       1.0  0.5838220715522766  0.2860575318336487  0.29165327548980713  1.0000
